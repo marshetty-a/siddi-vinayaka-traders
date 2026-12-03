@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Order by the case | Siddi Vinayaka Traders, Kothakota</title>
+<meta name="description" content="Wholesale packaged drinking water and cold drinks by the case in Kothakota, Wanaparthy District, Telangana. TATA Copper Water, Coca-Cola, Sprite, Thums Up, Maaza and Limca, delivered within 20 km. Order on WhatsApp.">
+<meta name="theme-color" content="#0B1F3A">
+<meta property="og:title" content="Siddi Vinayaka Traders — water & cold drinks by the case">
+<meta property="og:description" content="Wholesale supply for shops, hotels and functions within 20 km of Kothakota. Pick your cases and order on WhatsApp.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230B1F3A'/%3E%3Cpath d='M32 12c9 11 14 18 14 26a14 14 0 0 1-28 0c0-8 5-15 14-26z' fill='%2338BDF8'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anek+Telugu:wdth,wght@75..125,400..800&family=Young+Serif&family=Noto+Serif+Telugu:wght@500;700&display=swap" rel="stylesheet">
+<script>(function(){var l=null;try{l=new URLSearchParams(location.search).get("look");if(l)localStorage.setItem("svt.look",JSON.stringify(l));else l=JSON.parse(localStorage.getItem("svt.look")||"null")}catch(e){}document.documentElement.dataset.look=(l==="classy")?"classy":"hatke"})()</script>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"WholesaleStore","name":"Siddi Vinayaka Traders","url":"https://siddivinayakatraders.in/","telephone":"+917601047362","address":{"@type":"PostalAddress","addressLocality":"Kothakota","addressRegion":"Telangana","addressCountry":"IN"},"geo":{"@type":"GeoCoordinates","latitude":16.383293,"longitude":77.927551},"areaServed":["Kothakota","Wanaparthy","Pebbair","Amarchinta","Atmakur","Madanapur","Peddamandadi"]}
+</script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="hdr">
+  <div class="wrap">
+    <a class="brand" href="index.html" aria-label="Siddi Vinayaka Traders">
+      <span class="mark"><svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2.5c4.2 5.1 6.5 8.5 6.5 12.2a6.5 6.5 0 0 1-13 0c0-3.700 2.300-7.100 6.500-12.200z" fill="#38BDF8"/></svg></span>
+      <span><b>Siddi Vinayaka Traders</b><span data-t="tagline">Kothakota · Wholesale beverages</span></span>
+    </a>
+    <nav class="nav" aria-label="Sections">
+      <a href="index.html" data-t="navHome">Home</a>
+      <a href="#catalog" data-t="navCatalog">Catalogue</a>
+      <a href="#planner" data-t="navPlanner">Functions</a>
+    </nav>
+    <div class="lang" role="group" aria-label="Language">
+      <button type="button" data-lang="en" aria-pressed="true">EN</button>
+      <button type="button" data-lang="te" aria-pressed="false" lang="te">తెలుగు</button>
+    </div>
+    <a class="btn dark sm call" data-tel href="tel:+917601047362" aria-label="Call"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h4l2 5-2.500 1.500a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg><span data-t="call">Call</span></a>
+  </div>
+</header>
+
+<main id="top">
+<div class="page-h"><div class="wrap"><h1 data-t="orderTitle">Build your order</h1><p data-t="orderSub">Add cases, then send the list on WhatsApp. We reply with rates and a delivery time.</p><div class="repeat" id="repeat"><button type="button" class="btn sm" id="repeatBtn"><span id="repeatTxt"></span></button></div></div></div>
+<section id="catalog">
+  <div class="wrap">
+        <div class="chips" role="group" aria-label="Filter">
+      <button class="chip" type="button" data-f="all" aria-pressed="true" data-t="fAll">All</button>
+      <button class="chip" type="button" data-f="water" aria-pressed="false" data-t="fWater">Drinking water</button>
+      <button class="chip" type="button" data-f="cold-drink" aria-pressed="false" data-t="fCold">Cold drinks</button>
+      <button class="chip" type="button" data-f="event" aria-pressed="false" data-t="fEvent">Small packs for functions</button>
+    </div>
+    <div class="grid" id="grid"></div>
+    <p class="rates" data-t="rates">Rates change with season and quantity, so we share them on WhatsApp when you send your list.</p>
+    <div class="restock">
+      <div><b data-t="restockT">Shop restock · 18 cases</b><small data-t="restockS">6 water (1 L) and 12 mixed cold drinks. Change anything after adding.</small></div>
+      <button type="button" class="btn sm dark" id="restockBtn" data-t="addBundle">Add</button>
+    </div>
+  </div>
+</section>
+
+<section id="planner">
+  <div class="wrap">
+    <div class="plan">
+      <div>
+        <h2 data-t="planTitle">Planning a function?</h2>
+        <p class="sub" data-t="planSub">Slide to your guest count and we suggest a mix of small bottles. Add it, then change anything you like.</p>
+        <div class="guests">
+          <div class="guests-top"><label for="guests" data-t="guestsLbl">Guests</label><output id="guestsOut" for="guests">300</output></div>
+          <input type="range" id="guests" min="50" max="1000" step="25" value="300">
+          <div class="ticks"><span>50</span><span>500</span><span>1000</span></div>
+        </div>
+      </div>
+      <div class="mix">
+        <h3 data-t="mixTitle">Suggested mix</h3>
+        <ul id="mixList"></ul>
+        <div class="tot"><span data-t="total">Total</span><b id="mixTotal"></b></div>
+        <button type="button" class="btn block" id="mixAdd" data-t="mixAdd">Add this mix to my order</button>
+        <p class="note" data-t="mixNote">A starting point based on our usual wedding supply. We confirm the final quantities with you on WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div><b>Siddi Vinayaka Traders</b><br><span data-t="footAddr">Kothakota, Wanaparthy District, Telangana</span></div>
+    <div class="fa">
+      <a class="btn ghost sm" data-tel href="tel:+917601047362"><span data-phone>+91 76010 47362</span></a>
+      <button type="button" class="btn wa sm" data-wa><svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.300 14.100c-.200.600-1.300 1.200-1.800 1.200-.500.100-1 .300-3.400-.700-2.900-1.200-4.700-4.100-4.800-4.300-.100-.200-1.100-1.500-1.100-2.900s.700-2 1-2.300c.200-.300.500-.300.700-.300h.500c.200 0 .400 0 .600.500l.900 2.100c.100.200.100.400 0 .600l-.700.900c-.100.200-.300.300-.100.600.900 1.500 2 2.400 3.400 3 .200.100.400.100.600-.100l.800-1c.200-.300.400-.200.600-.100l2 1c.300.100.500.200.500.300.100.200.100.700-.100 1.500z"/></svg><span data-t="waAsk">Ask on WhatsApp</span></button>
+    </div>
+    <div class="looks" role="group" aria-label="Preview look"><span>Preview look</span><button type="button" data-look-set="hatke">Hatke</button><button type="button" data-look-set="classy">Classy</button></div>
+    <small>&copy; <span id="yr"></span> Siddi Vinayaka Traders · siddivinayakatraders.in</small>
+  </div>
+</footer>
+
+<div class="bar" id="bar" aria-live="polite">
+  <div class="bar-in">
+    <div><b id="barCount"></b><small id="barSub"></small></div>
+    <button type="button" class="btn wa" id="barBtn"><span data-t="review">Review order</span></button>
+  </div>
+</div>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheetTitle">
+  <div class="sheet-h"><h2 id="sheetTitle" data-t="yourOrder">Your order</h2><button type="button" class="x" id="sheetX" aria-label="Close"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div>
+  <div class="sheet-b">
+    <div style="display:grid;gap:4px">
+      <ul class="items" id="items"></ul>
+      <a class="addmore" id="addMore" href="order.html#catalog" data-t="addMore">+ Add more items</a>
+      <button type="button" class="clear" id="clearBtn" data-t="clear">Clear all</button>
+    </div>
+    <div class="form">
+      <div class="f" id="fName"><label for="bName" data-t="lName">Shop, hotel or function name</label><input id="bName" type="text" autocomplete="organization" enterkeyhint="next" placeholder="Sri Laxmi Kirana"><div class="err" data-t="eName">Please add a name so we know who the order is for.</div></div>
+      <div class="f2">
+        <div class="f"><label for="bType" data-t="lType">Ordering for</label><select id="bType"><option value="Kirana / Retail Store" data-t="tKirana">Kirana / retail shop</option><option value="Supermarket" data-t="tSuper">Supermarket</option><option value="Hotel / Restaurant" data-t="tHotel">Hotel / restaurant</option><option value="Wedding / Event Organizer" data-t="tEvent">Wedding / function</option></select></div>
+        <div class="f" id="fTown"><label for="bTown" data-t="lTown">Town or village</label><input id="bTown" type="text" list="townList" autocomplete="address-level2" enterkeyhint="next" placeholder="Kothakota"><datalist id="townList"></datalist><div class="err" data-t="eTown">Please tell us where to deliver.</div></div>
+      </div>
+      <div class="f"><label for="bNotes" data-t="lNotes">When do you need it? (optional)</label><input id="bNotes" type="text" enterkeyhint="done" placeholder="Tomorrow morning"></div>
+    </div>
+  </div>
+  <div class="sheet-f">
+    <button type="button" class="btn wa block" id="sendBtn"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.600 15.100L2 22l5-1.300A10 10 0 1 0 12 2zm5.300 14.100c-.200.600-1.300 1.200-1.800 1.200-.500.100-1 .300-3.400-.700-2.900-1.200-4.700-4.100-4.800-4.300-.100-.200-1.100-1.500-1.100-2.900s.700-2 1-2.300c.200-.300.500-.300.700-.300h.500c.200 0 .400 0 .600.500l.900 2.100c.100.200.100.400 0 .600l-.700.900c-.100.200-.300.300-.100.600.900 1.500 2 2.400 3.400 3 .200.100.400.100.600-.100l.800-1c.200-.300.400-.200.600-.100l2 1c.300.100.500.200.500.300.100.200.100.700-.100 1.500z"/></svg><span data-t="send">Send order on WhatsApp</span></button>
+    <div class="alt"><button type="button" id="copyBtn" data-t="copy">Copy message</button><a data-tel href="tel:+917601047362" data-t="callInstead">Call instead</a></div>
+  </div>
+</dialog>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script src="app.js"></script>
+</body>
+</html>
